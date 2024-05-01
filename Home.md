@@ -34,8 +34,8 @@ again, just like entity framework, you can create objects and use constructors t
 
 ```AutoMapByName(StringComparison nameMappingStringComparision = StringComparison.Ordinal, char[] headerTrimChars = null, char[] headerRemoveChars = null)``` - Will map columns found in the CSV file by name.  
 
-nameMappingStringComparision - Allows you to compare by ignoring case, etc.
+_nameMappingStringComparision_ - Allows you to compare by ignoring case, etc.
 
-headerTrimChars - What characters to trim from header names. If left null, it will copy the column trim characters.
+_headerTrimChars_ - What characters to trim from header names. If left null, it will copy the column trim characters.
 
-headerRemoveChars - What characters to remove from any position in the header names. set to { ' ' } EX: "First Name" becomes "FirstName" 
+_headerRemoveChars_ - What characters to remove from any position in the header names. EX. If set to { ' ' }  "First Name" becomes "FirstName" 
