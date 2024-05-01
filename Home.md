@@ -26,9 +26,7 @@ By default, much like entity framework, the source generator will choose the bes
 The above two methods allow you to override the best constructor default and let you choose the constructor based on argument types. Additionally,
 again, just like entity framework, you can create objects and use constructors that you normally couldn't (private, internal, etc.) as well as set properties you normally couldn't.
 
-# Mapping
-
-```MapToColumns()```
+# AutoMapping
 
 ```AutoMapByIndex()``` - Will map the columns found in the CSV file, in the same order as the class you are mapping to. NOTE: is you are using partial classes, or inheritence, this may not work correctly.
 
@@ -39,3 +37,7 @@ _nameMappingStringComparision_ - Allows you to compare by ignoring case, etc.
 _headerTrimChars_ - What characters to trim from header names. If left null, it will copy the column trim characters.
 
 _headerRemoveChars_ - What characters to remove from any position in the header names. EX. If set to { ' ' }  "First Name" becomes "FirstName" 
+
+# Manual Mapping
+
+```MapToColumns()```
